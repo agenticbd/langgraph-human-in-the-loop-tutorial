@@ -1,0 +1,52 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_name": "Maya Rahman",
+    "customer_email": "maya.rahman@example.com",
+    "item": "Wireless Mouse",
+    "amount": 18.0,
+    "days_since_delivery": 5,
+    "return_window_days": 30,
+    "status": "delivered"
+  },
+  {
+    "order_id": "ORD-4821",
+    "customer_name": "Tariq Hasan",
+    "customer_email": "tariq.hasan@example.com",
+    "item": "27-inch IPS Monitor",
+    "amount": 185.0,
+    "days_since_delivery": 4,
+    "return_window_days": 30,
+    "status": "delivered"
+  },
+  {
+    "order_id": "ORD-5102",
+    "customer_name": "Nadia Karim",
+    "customer_email": "nadia.karim@example.com",
+    "item": "Mechanical Keyboard",
+    "amount": 120.0,
+    "days_since_delivery": 9,
+    "return_window_days": 30,
+    "status": "delivered"
+  },
+  {
+    "order_id": "ORD-6309",
+    "customer_name": "Rafiq Islam",
+    "customer_email": "rafiq.islam@example.com",
+    "item": "Noise-Canceling Headphones",
+    "amount": 240.0,
+    "days_since_delivery": 47,
+    "return_window_days": 30,
+    "status": "delivered"
+  },
+  {
+    "order_id": "ORD-7210",
+    "customer_name": "Sara Ahmed",
+    "customer_email": "sara.ahmed@example.com",
+    "item": "USB-C Multiport Hub",
+    "amount": 65.0,
+    "days_since_delivery": 2,
+    "return_window_days": 30,
+    "status": "delivered"
+  }
+]

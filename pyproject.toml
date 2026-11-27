@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hitl-agent"
+version = "0.1.0"
+description = "LangGraph Human-in-the-Loop tutorial project with Pause, Approve, Edit, Reject, and Resume using Gemini 3.5 Flash Lite and SqliteSaver."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=1.2.22",
+    "langgraph-checkpoint-sqlite>=2.0.0",
+    "langchain-google-genai>=4.5.0",
+    "pydantic>=2.14.0",
+    "python-dotenv>=1.2.4",
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+hitl-agent = "hitl_agent.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hitl_agent"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+testpaths = ["tests"]
